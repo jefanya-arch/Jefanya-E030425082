@@ -33,7 +33,7 @@
                     <div class="contact-form-card">
                         <form action="#" method="POST">
                             <fieldset class="form-fieldset">
-                                <legend>Informasi Identitas Pemesan</legend>
+                                <legend>1. Informasi Identitas Pemesan</legend>
 
                                 <div class="form-group">
                                     <label for="name">Nama / Instansi <span class="required">*</span></label>
@@ -71,7 +71,7 @@
                             </fieldset>
 
                             <fieldset class="form-fieldset">
-                                <legend>Rincian Pemesanan Jasa Digital</legend>
+                                <legend>2.Rincian Pemesanan Jasa Digital</legend>
 
                                 <div class="form-group">
                                     <label for="pilih_paket">Pilih Paket Layanan <span class="required">*</span></label>
@@ -83,6 +83,26 @@
                                         <option value="Custom">Konsultasi Custom Project</option>
                                     </select>
                                 </div>
+
+                                <!-- FITUR BARU: DYNAMIC INPUT DENGAN TOMBOL TAMBAL  -->
+                                 <div class="form-group">
+                                    <label>Link Website Acuan / Referensi Desain Anda:</label>
+                                    <p style="font-size: 0.85rem; color: #666; margin-bottom: 8px;"> Punya contoh Website yang anda sukai? Klik tombol tambah jika memiliki lebih dari 1 tautan acuan.
+                                    </p>
+
+                                 <!-- Wadah penampung elemen inputaan yang di tambahkan 35 -->
+                                  <div id="wadah-referensi">
+                                    <div class="dynamic-input-row" id="referensi-row-1">
+                                        <input type="url" name="referensi-link[]"
+                                        placeholder="[Link bermasalh akan dihapus]" class="input-dynamic">
+                                    </div>
+                                  </div>
+
+                                  <!-- Tombol Pemicu Javascrip tambah input link() -->
+                                   <button type="button" class="btn-tambah" onclick="tambahInputLink()">+ Tambah Link Acuan Lain </button>
+
+                                </div>
+
 
                                 <div class="form-group">
                                     <label>Layanan Tambahan (Add-Ons)</label>
@@ -168,6 +188,7 @@
     <footer>
         <p>&copy; 2026 Poliban DigiCraft Studio - Hak Cipta Dilindungi Undang-undang</p>
     </footer>
+    <script src="script.js"></script>
 </body>
 
 </html>
