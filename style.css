@@ -474,3 +474,175 @@ footer {
 .btn-hapus:hover {
   background-color: #ffcdd2;
 }
+
+/* HALAMAN TENTANG FOUNDER (LAYOUT MENYAMPING) */
+.about-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.about-header h1 {
+    color: var(--white);
+    font-size: 2rem;
+    margin-bottom: 8px;
+}
+
+.about-header p {
+    color: var(--white);
+    opacity: 0.9;
+    font-size: 0.95rem;
+}
+
+/* Wadah 2 Kolom Menyamping (seperti .contact-wrapper) */
+.about-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    align-items: stretch;
+}
+
+/* Kolom Kiri: Profil, Visi & Misi */
+.about-main-card {
+    flex: 2 1 520px;
+    background-color: var(--white);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: var(--shadow-soft);
+    border: 1px solid var(--border-color);
+    line-height: 1.6;
+}
+
+.founder-badge {
+    display: inline-block;
+    background-color: var(--accent-color);
+    color: var(--white);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.about-main-card h2 {
+    color: var(--primary-dark);
+    font-size: 1.6rem;
+    margin-bottom: 6px;
+}
+
+.about-main-card .founder-name {
+    color: var(--primary-color);
+    font-size: 1.25rem;
+    margin-bottom: 16px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--border-color);
+}
+
+.about-main-card p {
+    color: var(--secondary-color);
+    margin-bottom: 14px;
+    line-height: 1.6;
+}
+
+/* Visi & Misi dibuat menyamping 2 kolom di dalam kartu kiri */
+.vision-mission-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 22px;
+}
+
+.vm-box {
+    flex: 1 1 220px;
+    background-color: #eef7f7;
+    border-left: 4px solid var(--primary-color);
+    padding: 18px;
+    border-radius: 8px;
+}
+
+.vm-box h3 {
+    color: var(--primary-dark);
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.vm-box p {
+    margin-bottom: 0;
+    font-size: 0.95rem;
+}
+
+.mission-list {
+    padding-left: 18px;
+    margin: 0;
+}
+
+.mission-list li {
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+    color: var(--secondary-color);
+    line-height: 1.5;
+}
+
+/* Kolom Kanan: Kartu Keahlian Founder (Tema Teal seperti .contact-info-card) */
+.about-sidebar-card {
+    flex: 1 1 300px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: var(--shadow-soft);
+    display: flex;
+    flex-direction: column;
+    line-height: 1.6;
+}
+
+.about-sidebar-card h3 {
+    font-size: 1.35rem;
+    margin-bottom: 16px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.skills-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 25px 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skills-list li {
+    background-color: rgba(255, 255, 255, 0.15);
+    color: var(--white);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    transition: var(--transition-fast);
+}
+
+.skills-list li:hover {
+    background-color: var(--accent-color);
+    border-color: var(--accent-color);
+}
+
+/* Tombol Aksi di Kolom Kanan */
+.btn-accent {
+    display: block;
+    background-color: var(--accent-color);
+    color: var(--white);
+    text-decoration: none;
+    text-align: center;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 0.95rem;
+    margin-top: auto;
+    transition: var(--transition-fast);
+}
+
+.btn-accent:hover {
+    background-color: var(--primary-dark);
+}
