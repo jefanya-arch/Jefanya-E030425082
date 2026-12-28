@@ -80,15 +80,6 @@ function hapusInputLink(rowId) {
 /* C. LOGIKA UNTUK HALAMAN TENTANG FOUNDER (tentang.html) */
 
 document.addEventListener("DOMContentLoaded", function () {
-  // Interaksi klik pada skill tag
-  let skillTags = document.querySelectorAll(".skill-tag");
-  skillTags.forEach(function (tag) {
-    tag.addEventListener("click", function () {
-      alert("Keahlian Jefanya: " + tag.innerText);
-      console.log("Skill diklik: " + tag.innerText);
-    });
-  });
-
   // Interaksi klik pada kartu hobi
   let hobbyCards = document.querySelectorAll(".hobby-card");
   hobbyCards.forEach(function (card) {
