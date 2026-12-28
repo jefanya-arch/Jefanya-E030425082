@@ -646,3 +646,171 @@ footer {
 .btn-accent:hover {
     background-color: var(--primary-dark);
 }
+
+/* =========================================================
+   TAMBAHAN CSS: BIODATA, PENDIDIKAN, KEAHLIAN & HOBI
+   ========================================================= */
+
+/* Daftar Biodata di Kolom Kiri */
+.biodata-list {
+    list-style: none;
+    padding: 15px 18px;
+    margin: 0 0 18px 0;
+    background-color: #eef7f7;
+    border-left: 4px solid var(--primary-color);
+    border-radius: 8px;
+}
+
+.biodata-list li {
+    padding: 5px 0;
+    font-size: 0.95rem;
+    color: var(--secondary-color);
+    border-bottom: 1px dashed var(--border-color);
+}
+
+.biodata-list li:last-child {
+    border-bottom: none;
+}
+
+.biodata-list strong {
+    color: var(--primary-dark);
+    display: inline-block;
+    min-width: 130px;
+}
+
+/* Styling Umum Kartu Section Tambahan */
+.education-section,
+.skills-section,
+.hobbies-section {
+    background-color: var(--white);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: var(--shadow-soft);
+    border: 1px solid var(--border-color);
+    margin-top: 30px;
+    margin-bottom: 0;
+}
+
+.education-section h2,
+.skills-section h2,
+.hobbies-section h2 {
+    color: var(--primary-dark);
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--border-color);
+}
+
+/* Timeline Riwayat Pendidikan */
+.timeline {
+    position: relative;
+    padding-left: 25px;
+    border-left: 3px solid var(--primary-color);
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 22px;
+    padding: 15px 18px;
+    background-color: #eef7f7;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    transition: var(--transition-fast);
+}
+
+.timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -34px;
+    top: 20px;
+    width: 14px;
+    height: 14px;
+    background-color: var(--accent-color);
+    border: 3px solid var(--white);
+    border-radius: 50%;
+}
+
+.timeline-item:hover {
+    transform: translateX(6px);
+    box-shadow: var(--shadow-soft);
+}
+
+.timeline-item .year {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--white);
+    font-size: 0.78rem;
+    font-weight: bold;
+    padding: 3px 10px;
+    border-radius: 20px;
+    margin-bottom: 8px;
+}
+
+.timeline-item h3 {
+    color: var(--primary-dark);
+    font-size: 1.1rem;
+    margin-bottom: 4px;
+}
+
+.timeline-item p {
+    color: var(--secondary-color);
+    font-size: 0.92rem;
+    margin: 0;
+}
+
+/* Grid Keahlian (Skill Tags) */
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skill-tag {
+    background-color: #eef7f7;
+    color: var(--primary-dark);
+    border: 1px solid var(--primary-color);
+    padding: 10px 18px;
+    border-radius: 25px;
+    font-size: 0.92rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition-fast);
+}
+
+.skill-tag:hover {
+    background-color: var(--primary-color);
+    color: var(--white);
+    transform: translateY(-3px);
+}
+
+/* Grid Hobi */
+.hobbies-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.hobby-card {
+    background-color: #eef7f7;
+    color: var(--primary-dark);
+    border: 1px solid var(--border-color);
+    border-top: 4px solid var(--accent-color);
+    padding: 18px 15px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: var(--transition-fast);
+}
+
+.hobby-card:hover {
+    background-color: var(--accent-color);
+    color: var(--white);
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-soft);
+}
